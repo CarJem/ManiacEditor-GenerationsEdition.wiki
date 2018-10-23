@@ -8,7 +8,7 @@
 * Other - Contains Settings, Controls, and the About Page
 * Developer - Contains Development Tools for the People who work on the Editor
 
-## Main Toolbar and Left Toolstrip
+## Main Toolbar
 
 * New File - Unimplemented
 
@@ -53,6 +53,8 @@
 * Edit Entities - Allows you to change the placement and or add/remove entities from the scene using entity edit mode.
 
 * Extra Edit Layer Buttons - Allows you to edit the non-main layers within the scene.
+
+## Left Toolstrip
 
 * Virtual Walkaround (Pre-Load Scene) - Automatically Goes to all of the corners in the scene in an attempt to improve performance (if you are using the x86 version you may not be able to use this feature correctly)
 
