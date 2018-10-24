@@ -1,10 +1,10 @@
 [[https://github.com/carjem/ManiacEditor-GenerationsEdition/blob/master/Wiki/UI Overview.png|alt=Overview]]
 ## Contents
-* Red - [Main Menu Bar](https://github.com/CarJem/ManiacEditor-GenerationsEdition/wiki/The-Main-Interface-Basics/_edit#main-menu-bar)
-* Light Blue - [Main Toolbar](https://github.com/CarJem/ManiacEditor-GenerationsEdition/wiki/The-Main-Interface-Basics/_edit#main-toolbar)
-* Yellow/Green - [Edit/View Toolbar Section](https://github.com/CarJem/ManiacEditor-GenerationsEdition/wiki/The-Main-Interface-Basics/_edit#editview-toolbar-section)
-* Purple - [Left Toolstrip](https://github.com/CarJem/ManiacEditor-GenerationsEdition/wiki/The-Main-Interface-Basics/_edit#left-toolstrip)
-* Dark Blue - [Lower Toolstrip](https://github.com/CarJem/ManiacEditor-GenerationsEdition/wiki/The-Main-Interface-Basics/_edit#lower-toolstrip)
+* Red - [Main Menu Bar](https://github.com/CarJem/ManiacEditor-GenerationsEdition/wiki/The-Main-Interface-Basics/#main-menu-bar)
+* Light Blue - [Main Toolbar](https://github.com/CarJem/ManiacEditor-GenerationsEdition/wiki/The-Main-Interface-Basics/#main-toolbar)
+* Yellow/Green - [Edit/View Toolbar Section](https://github.com/CarJem/ManiacEditor-GenerationsEdition/wiki/The-Main-Interface-Basics/#editview-toolbar-section)
+* Purple - [Left Toolstrip](https://github.com/CarJem/ManiacEditor-GenerationsEdition/wiki/The-Main-Interface-Basics/#left-toolstrip)
+* Dark Blue - [Lower Toolstrip](https://github.com/CarJem/ManiacEditor-GenerationsEdition/wiki/The-Main-Interface-Basics/#lower-toolstrip)
 
 ## Main Menu Bar
 [[https://github.com/carjem/ManiacEditor-GenerationsEdition/blob/master/Wiki/Menu Bar Overview.png|alt=Menu Bar Overview]]
