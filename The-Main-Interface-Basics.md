@@ -1,9 +1,9 @@
 ## Main Menu Bar
 
-* File - Functions related to saving, loading, exporting and quiting.
+* File - Functions related to saving, loading, exporting and quitting.
 * Edit - Undo,Redo,Copy,Cut,Paste,Flip and Duplicate Functions
-* Stage - Tools to Handle Varrious functions of the scene (Layer Editor, Entity Manager, Import Sounds)
-* Scene/Data - Shortcuts to folders related to the current scene / data folder setup
+* Stage - Tools to Handle Various functions of the scene (Layer Editor, Entity Manager, Import Sounds)
+* Scene/Data - Shortcuts to folders related to the current scene/data folder setup
 * Tools - Contains some tools that may be included in Maniac Editor, or launchable via the editor as shortcuts
 * Other - Contains Settings, Controls, and the About Page
 * Developer - Contains Development Tools for the People who work on the Editor
@@ -62,7 +62,7 @@
 
 ## Lower Toolstrip
 
-1. Mouse Position - gives you the X, Y coordinates on where you mouse is in relationship to the pixels within the scene
+1. Mouse Position - gives you the X, Y coordinates on where your mouse is in relationship to the pixels within the scene
 
 2. Amount of Tiles in Selection - Shows how many tiles you currently have selected, if using pixel mode, it will multiply this by 16, effectively giving you the length of the selection in pixels when used correctly.
 
@@ -72,14 +72,14 @@
 
 5. Scroll Bar Position Values - Developer Related; Subject to Removal
 
-6. Toggle Pixel Mode Button - Show some of the toolstrip values counted in pixels rather than counted by tiles.
+6. Toggle Pixel Mode Button - Show some of the tool strip values counted in pixels rather than counted by tiles.
 
 7. Nudge Faster Toggle - Makes you selection by arrow keys move faster; can be adjusted in the options menu
 
 8. Scroll Lock - Lock the Axis to Which the Mouse Wheel Scrolls
 
-9. More Options - Contains other various options; clicking the gear will trigger the most recent item you selected from the drop down selector
+9. More Options - Contains other various options; clicking the gear will trigger the most recent item you selected from the drop-down selector
 
-10. Level ID Status - The Level ID #; Important when using the Run Scene Function, if this is -1, your scene cannot auto boot.
+10. Level ID Status - The Level ID #; Important when using the Run Scene Function, if this is -1, your scene cannot autoboot.
 
 11. Data Directory Path - The Path of the Data Directory you are Currently Using
