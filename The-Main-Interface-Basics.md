@@ -77,7 +77,7 @@
 2. Multi-Layer Select - Currently Unavailable; Allows you to edit the major layers all at once without changing the layer they are on
 
 ## Lower Toolstrip
-[[https://github.com/carjem/ManiacEditor-GenerationsEdition/blob/master/Wiki/Info Strip Overview.png|alt=Info Strip Overview]]
+[[https://github.com/carjem/ManiacEditor-GenerationsEdition/blob/master/Wiki//Info Strip Overview (Enlarged).png|alt=/Info Strip Overview (Enlarged))]]
 
 1. Mouse Position - gives you the X, Y coordinates on where your mouse is in relationship to the pixels within the scene
 
